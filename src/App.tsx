@@ -53,15 +53,15 @@ function App() {
           <Section
             id="work"
             title="Work"
-            note="A few projects and the decisions behind them. Open a row for the detail."
+            note="Client systems, and a few things I build for myself. Open a row for the detail."
           >
             <Work />
           </Section>
 
           <Section
-            id="beyond-work"
-            title="Beyond work"
-            note="Education, hackathons, and the interests that keep the engine tuned."
+            id="education"
+            title="Education & languages"
+            note="A degree I came back to finish, and the languages I work in."
           >
             <Notes />
           </Section>

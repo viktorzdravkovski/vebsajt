@@ -17,9 +17,9 @@ router, or test suite.
 - `npm run build` and `npm run lint` pass.
 - The design keeps the editorial structure (rules, scale, whitespace, Bricolage Grotesque +
   Instrument Sans) but the ground flipped dark: a fixed neon PCB background re-draws the owner's
-  hand-sketched fog-light schematic with animated current. Content copy ("Boring on purpose") is
-  untouched.
-- Content is still largely placeholder data in `src/data.ts`. The layout is not waiting on it.
+  hand-sketched fog-light schematic with animated current. The headline ("Built to stay on.")
+  powers on with the board.
+- Content in `src/data.ts` comes from the owner's CV.
 - `README.md` and `DESIGN.md` describe the current design. `TODO.md` holds the content and
   deployment checklist.
 

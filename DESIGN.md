@@ -2,7 +2,7 @@
 
 ## Subject, audience, job
 
-- **Subject:** a software engineer with ten years across systems, platform, and product work.
+- **Subject:** a senior software engineer with nine years across backend and platform work.
 - **Audience:** engineering leads and technical recruiters who are skimming for depth.
 - **Job:** make the work legible in thirty seconds and worth reading for three minutes.
 
@@ -12,8 +12,8 @@ as an engineering document.
 ## Direction
 
 Editorial and type-led, printed on a board instead of on paper. The fixed background is a dark
-PCB carrying a neon re-drawing of a hand-sketched automotive fog-light schematic — the joke being
-that a page titled "Boring on purpose" runs on a board full of live current. The structure still
+PCB carrying a neon re-drawing of a hand-sketched automotive fog-light schematic, and
+the headline, "Built to stay on.", is wired into it: a trace feeds the final period, which stays lit. The structure still
 comes from rules, scale, and whitespace; the circuit is scenery, not content.
 
 ## Color
@@ -88,7 +88,11 @@ Circuit motion (all decorative, all CSS):
 - **Via sparkle**: four vias blink on long offset schedules.
 - **Drift**: the whole board drifts subtly over 90 seconds.
 
-Page motion is unchanged: hero lines rise, section rules scale in, headings lift, the scroll
+Headline power-on (`Hero.tsx`, `.hero-word`, `.hero-lamp`, `.hero-trace`): the four words switch on
+in turn with a single dip each, then current runs from a via along a short trace into the final
+period, which ignites like the LEDs and stays on. It plays once and settles in about 2.5 seconds.
+
+Other page motion: section rules scale in, headings lift, the scroll
 progress bar runs, the accordion stays accessible (`aria-expanded` / `controls` / `inert`
 panels), the contact email leans toward the pointer, links draw their underlines, and the status
 dot pulses. The contact links — display email and the GitHub/LinkedIn values — carry a
